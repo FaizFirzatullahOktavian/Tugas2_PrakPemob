@@ -1,0 +1,45 @@
+export const colors = {
+  primary: '#2D1B4E',
+  secondary: '#4A2C6D',
+  accent: '#E8A0BF',
+  highlight: '#FF6B9D',
+  gradient1: '#C9B1FF',
+  gradient2: '#FFD6E0',
+  background: '#FAF0F5',
+  card: '#FFFFFF',
+  text: '#2D1B4E',
+  textLight: '#8B7A9B',
+  border: '#F0E6F0',
+  shadow: 'rgba(45, 27, 78, 0.1)',
+  white: '#FFFFFF',
+  success: '#A8D8EA',
+  warning: '#FFD3B4',
+  info: '#B5D8EB',
+  gold: '#D4A5A5',
+  champagne: '#F7E7CE',
+  dream: '#E8D5F5',
+};
+
+export const shadows = {
+  small: {
+    shadowColor: '#2D1B4E',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.08,
+    shadowRadius: 8,
+    elevation: 3,
+  },
+  medium: {
+    shadowColor: '#2D1B4E',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.12,
+    shadowRadius: 12,
+    elevation: 5,
+  },
+  large: {
+    shadowColor: '#2D1B4E',
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.16,
+    shadowRadius: 16,
+    elevation: 8,
+  },
+};

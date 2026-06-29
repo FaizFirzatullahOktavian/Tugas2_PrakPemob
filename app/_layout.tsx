@@ -1,24 +1,49 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
-import { Stack } from 'expo-router';
-import { StatusBar } from 'expo-status-bar';
-import 'react-native-reanimated';
+import { Stack } from "expo-router";
+import { colors } from "../styles";
 
-import { useColorScheme } from '@/hooks/use-color-scheme';
-
-export const unstable_settings = {
-  anchor: '(tabs)',
-};
-
-export default function RootLayout() {
-  const colorScheme = useColorScheme();
-
+export default function Layout() {
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
-      </Stack>
-      <StatusBar style="auto" />
-    </ThemeProvider>
+    <Stack
+      screenOptions={{
+        headerStyle: {
+          backgroundColor: colors.primary,
+        },
+        headerTintColor: colors.champagne,
+        headerTitleStyle: {
+          fontWeight: "600",
+          fontSize: 18,
+        },
+        headerShadowVisible: false,
+        headerBackTitle: "Kembali",
+      }}
+    >
+      <Stack.Screen
+        name="index"
+        options={{
+          title: "Sistem Jadwal Kuliah"
+        }}
+      />
+
+      <Stack.Screen
+        name="summary"
+        options={{
+          title: "Ringkasan Mata Kuliah"
+        }}
+      />
+
+      <Stack.Screen
+        name="meetings"
+        options={{
+          title: "Daftar Pertemuan"
+        }}
+      />
+
+      <Stack.Screen
+        name="schedule"
+        options={{
+          title: "Jadwal Per Hari"
+        }}
+      />
+    </Stack>
   );
 }
